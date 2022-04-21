@@ -1,6 +1,6 @@
 ## Description
-useDoubleClick is constitued of 3 arguments, there is useDoubleClick(ref: RefObject<HTMLElement>, callback: () => void, msDetector: number). *
-I don't have to explaine the first two however msDetector is used to register the double click which is under a certain amount of millisecond, for example clicks which are over the limit of 300ms are not register.
+useDoubleClick is constitued of 3 arguments, there is useDoubleClick(ref: RefObject<HTMLElement>, callback: () => void, msDetector: number).
+I don't have to explain the first two however msDetector is used to register the double click which is under a certain amount of millisecond, for example clicks which are over the limit of 300ms are not register.
 
 ## Example
 ```jsx
