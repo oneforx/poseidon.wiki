@@ -23,7 +23,7 @@ const MyRedButton = () => {
        "border-red-400": true,
        "bg-red-500": true,
        "rounded": true,
-       "disabled": disabled, // here when disabled will change value, it will appear as disabled or not
+       "disabled": disabled, // here when disabled will be false, disabled will not be part of the final result
        "text-white": true,
        "font-bold": true
    });
