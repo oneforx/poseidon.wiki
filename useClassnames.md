@@ -1,5 +1,7 @@
-# useClassnames
+# Hook : useClassnames
 ## Description
+This hook is used to create a phrase of classnames dynamically
+
 ## Example
 In this example i will use tailwind which is class based
 
