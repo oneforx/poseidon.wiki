@@ -1,4 +1,3 @@
-# Hook : useClassnames
 ## Description
 This hook is used to create a phrase of classnames dynamically
 
